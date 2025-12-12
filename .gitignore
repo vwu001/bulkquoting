@@ -1,0 +1,18 @@
+# Node / JS
+node_modules/
+dist/
+.build/
+.next/
+out/
+
+# Python
+.venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
